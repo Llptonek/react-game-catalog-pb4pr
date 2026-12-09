@@ -1,5 +1,5 @@
 # Game Catalog
-
+lalaala
 Projekt startowy do nauki Reacta oraz pracy zespołowej z Git i GitHub. Aplikacja jest celowo niedokończona, a zespół trzyosobowy ma ją rozbudować.
 
 ## Uruchomienie
