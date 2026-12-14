@@ -7,7 +7,7 @@ function GameCatalog({ games }) {
   // TODO: przekazać searchText i onSearchChange do SearchBar
   // TODO: wyfiltrować gry po tytule (filter)
   // TODO: wyświetlić wszystkie gry zamiast jednej (map)
-  const [searchText,setSearchText] = useState();
+  const [searchText,setSearchText] = useState("");
 
   return (
     <div className="game-catalog">
@@ -17,8 +17,9 @@ function GameCatalog({ games }) {
       />
       <div className="row game-list">
         <div className="col-12 col-md-6 col-lg-4">
-          {searchText.toLowerCase()}
-          {games.filter(game =>game.title.toLowerCase().includes(searchText.toLowerCase())).map(game => (<GameCard key={game.id} game={game} />))}
+          
+          {games.filter(game =>
+    game.title.toLowerCase().includes(searchText.toLowerCase())).map(game => (<GameCard key={game.id} game={game} />))}
         </div>
       </div>
     </div>

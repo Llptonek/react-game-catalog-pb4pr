@@ -6,11 +6,11 @@ function GameCard({ game }) {
     <div className="card game-card">
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
-        <img src={game.image} alt={game.title} />
-        <p>Gatunek: {game.genre}</p>
-        <p>Cena: {game.price}</p>
-        <p>Rok: {game.year}</p>
-        <p>Opis: {game.description}</p>
+        <img src={game.image} alt={game.title} className="card-image game-card-image"/>
+        <p className="card-genre game-card-genre">Gatunek: {game.genre}</p>
+        <p className="card-price game-card-price">Cena: {game.price}</p>
+        <p className="card-yeat game-card-year">Rok: {game.year}</p>
+        <p className="card-description game-card-description">Opis: {game.description}</p>
         <button className="btn btn-primary">Szczegóły</button>
       </div>
     </div>
