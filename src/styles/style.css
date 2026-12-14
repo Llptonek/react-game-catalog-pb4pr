@@ -1,7 +1,44 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("C:\Users\student\Desktop\csss\react-game-catalog-pb4pr\public\images\c8.gif");
+ 
+  background-position: center;
+  background-repeat: repeat;
+}
+
 
 .app-title {
   margin: 24px 0;
   text-align: center;
+  animation: zmienTlo 1s infinite alternate ease-in-out;
+}
+
+@keyframes zmienTlo {
+  0% {
+    background-color: #2b7cff;
+    color: #ffff00;           
+  }
+  20% {
+    background-color: #ff007f; 
+    color: #00ffff;            
+  }
+  40% {
+    background-color: #33ff18; 
+    color: #7000ff;            
+  }
+  60% {
+    background-color: #ffff00; 
+    color: #ff0202;           
+  }
+  80% {
+    background-color: #9d00ff; 
+    color: #33ff18;            
+  }
+  100% {
+    background-color: #2b7cff; 
+    color: #ffff00;
+  }
 }
 .app-header{
   font-family: 'Times New Roman', Times, serif;
