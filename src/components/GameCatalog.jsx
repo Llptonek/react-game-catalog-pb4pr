@@ -16,7 +16,7 @@ function GameCatalog({ games }) {
       onSearchChange={setSearchText}
       />
       <div className="row game-list">
-        <div className="col-12 col-md-6 col-lg-4">
+        <div className="col-10 col-md-6 col-lg-6">
           {games.filter(game =>game.title.includes(searchText)).map(game => (<GameCard key={game.id} game={game} />))}
         </div>
       </div>

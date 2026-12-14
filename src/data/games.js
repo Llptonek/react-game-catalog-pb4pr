@@ -37,7 +37,7 @@ export const games = [
     year: 2020,
     description:
       "Gra RPG z otwartym światem, osadzona w futurystycznym Night City, gdzie wcielasz się w najemnika o imieniu V.",
-    image: "\images\Cyberpunk2077.jpg",
+    image: "/images/Cyberpunk2077.jpg",
     size: "70 GB",
     discount: 15,
   },
@@ -121,7 +121,7 @@ export const games = [
     year: 2023,
     description:
       "Gra RPG osadzona w świecie Harry'ego Pottera, w której odkrywasz tajemnice Hogwartu i uczysz się magii.",
-    image: "\images\hogwartslegacy.jpg",
+    image: "/images/hogwartslegacy.jpg",
     size: "85 GB",
     discount: 30,
   },
