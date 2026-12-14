@@ -24,7 +24,7 @@ useEffect(() => {
         <p className="card-price game-card-price">Cena: {dihCena}</p>
         <p className="card-year game-card-year">Rok: {game.year}</p>
         <p className="card-description game-card-description">Opis: {game.description}</p>
-        <p className="card-dihText game-card-dihText">{dihText}</p>
+        <p className="card-dihText game-card-dihText">{dihText} {game.discount}%</p>
         <p>Ocena :{game.rating}</p>
         <button className="btn btn-primary">Szczegóły</button>
       </div>
