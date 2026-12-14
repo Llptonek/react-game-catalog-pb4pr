@@ -1,6 +1,43 @@
+
 .app-title {
   margin: 24px 0;
   text-align: center;
 }
+.app-header{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 6;
+  text-align: center;
+}
+.game-catalog{
+  margin: 24px 0;
+}
+.game-card{
+  margin: 20px;
+}
+.game-card-image{
+  height: 400px;
+  width: 200px;
+}
+.game-card-title{
+  font-weight: bold;
+}
+.game-card-genre{
+  font-size: smaller;
+  color: aqua;
+}
+.game-card-price{
+  font-size: small;
+  color: green;
+}
+.game-card-description{
+  font-size: medium;
+  color: chocolate;
+}
+.game-card-dihText{
+  color: red;
+  font-weight: bolder;
+}
+
+
 
 /* TODO: dodać style pozostałych klas (lista w README.md) */
