@@ -8,7 +8,7 @@ function GameCard({ game }) {
 useEffect(() => {
     if (game.discount > 0) {
         setDihText("ZAJEBISTA PRZECENAAAAAAA!!!!!!!!!!!!!!!!!")
-        setDihCena(game.price * (100 - game.discount) / 100)
+        setDihCena(Math.round(game.price * (100 - game.discount) / 100),2)
     } else {
         setDihText("")
         setDihCena(game.price)
@@ -25,6 +25,7 @@ useEffect(() => {
         <p className="card-yeat game-card-year">Rok: {game.year}</p>
         <p className="card-description game-card-description">Opis: {game.description}</p>
         <p className="card-dihText game-card-dihText">{dihText}</p>
+        <p>Ocena :{game.rating}</p>
         <button className="btn btn-primary">Szczegóły</button>
       </div>
     </div>
