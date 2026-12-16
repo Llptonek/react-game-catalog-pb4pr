@@ -19,12 +19,12 @@ useEffect(() => {
     <div className="card game-card">
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
-        <img src={game.image} alt={game.title} className="card-image game-card-image"/>
+        <center><img src={game.image} alt={game.title} className="card-image game-card-image"/></center>
         <p className="card-genre game-card-genre">Gatunek: {game.genre}</p>
         <p className="card-price game-card-price">Cena: {dihCena}</p>
-        <p className="card-year game-card-year">Rok: {game.year}</p>
+        <p className="card-yeat game-card-year">Rok: {game.year}</p>
         <p className="card-description game-card-description">Opis: {game.description}</p>
-        <p className="card-dihText game-card-dihText">{dihText} {game.discount}%</p>
+        <p className="card-dihText game-card-dihText">{dihText}</p>
         <p>Ocena :{game.rating}</p>
         <button className="btn btn-primary">Szczegóły</button>
       </div>

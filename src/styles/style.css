@@ -1,6 +1,82 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("C:\Users\student\Desktop\csss\react-game-catalog-pb4pr\public\images\c8.gif");
+ 
+  background-position: center;
+  background-repeat: repeat;
+}
+
+
 .app-title {
   margin: 24px 0;
   text-align: center;
+  animation: zmienTlo 1s infinite alternate ease-in-out;
 }
+
+@keyframes zmienTlo {
+  0% {
+    background-color: #2b7cff;
+    color: #ffff00;           
+  }
+  20% {
+    background-color: #ff007f; 
+    color: #00ffff;            
+  }
+  40% {
+    background-color: #33ff18; 
+    color: #7000ff;            
+  }
+  60% {
+    background-color: #ffff00; 
+    color: #ff0202;           
+  }
+  80% {
+    background-color: #9d00ff; 
+    color: #33ff18;            
+  }
+  100% {
+    background-color: #2b7cff; 
+    color: #ffff00;
+  }
+}
+.app-header{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 6;
+  text-align: center;
+}
+.game-catalog{
+  margin: 24px 0;
+}
+.game-card{
+  margin: 20px;
+  width: 170%;
+  background-color: rgb(236, 236, 236);
+}
+.game-card-image{
+  height: 350px;
+  
+}
+.game-card-title{
+  font-weight: bold;
+}
+.game-card-genre{
+  font-size: smaller;
+  color: rebeccapurple;
+}
+.game-card-price{
+  font-size: larger;
+  color: green;
+}
+.game-card-description{
+  font-size: medium;
+  color: chocolate;
+}
+.game-card-dihText{
+  color: red;
+  font-weight: bolder;
+}
+
+
 
 /* TODO: dodać style pozostałych klas (lista w README.md) */
