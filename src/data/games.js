@@ -142,7 +142,7 @@ export const games = [
   {
     id: 11,
     title: "Resident Evil 4 Remake",
-    rating: 9.1,
+    rating: 9.0,
     wydawca: "Capcom",
     genre: "Horror",
     price: 169.99,
