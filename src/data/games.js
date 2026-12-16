@@ -9,7 +9,7 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "\images\witcher.jpg",
+    image: "/images/witcher.jpg",
     size: "50 GB",
     discount: 20,
   },
@@ -23,7 +23,7 @@ export const games = [
     year: 2011,
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
-    image: "\images\Portal2.jpg",
+    image: "/images/Portal2.jpg",
     size: "22 GB",
     discount: 0,
   },
@@ -51,7 +51,7 @@ export const games = [
     year: 2018,
     description:
       "Przygodowa gra akcji osadzona na Dzikim Zachodzie, opowiadająca historię Arthura Morgana i gangu Van der Lindego.",
-    image: "\images\rdr2.jpg",
+    image: "/images/rdr2.jpg",
     size: "120 GB",
     discount: 10,
   },
@@ -65,7 +65,7 @@ export const games = [
     year: 2013,
     description:
       "Gra akcji z otwartym światem, w której poznajesz historie trzech bohaterów w fikcyjnym Los Santos.",
-    image: "\images\gtaV.png",
+    image: "/images/gtaV.png",
     size: "110 GB",
     discount: 25,
   },
@@ -79,7 +79,7 @@ export const games = [
     year: 2011,
     description:
       "Gra sandbox, w której możesz budować, eksplorować świat, zbierać surowce i walczyć z przeciwnikami.",
-    image: "\images\minecraft.jpg",
+    image: "/images/minecraft.jpg",
     size: "2 GB",
     discount: 0,
   },
@@ -93,7 +93,7 @@ export const games = [
     year: 2022,
     description:
       "Wymagająca gra RPG z otwartym światem, pełnym tajemnic, potężnych przeciwników i niebezpiecznych bossów.",
-    image: "\images\eldenring.jpg",
+    image: "/images/eldenring.jpg",
     size: "60 GB",
     discount: 0,
   },
@@ -107,7 +107,7 @@ export const games = [
     year: 2022,
     description:
       "Przygodowa gra akcji przedstawiająca dalsze losy Kratosa i jego syna Atreusa podczas nordyckiego Ragnaröku.",
-    image: "\images\gowragnarok.jpg",
+    image: "/images/gowragnarok.jpg",
     size: "90 GB",
     discount: 0,
   },
@@ -135,7 +135,7 @@ export const games = [
     year: 2021,
     description:
       "Gra wyścigowa z otwartym światem, w której możesz ścigać się setkami samochodów na malowniczych trasach Meksyku.",
-    image: "\images\fh5.jpg",
+    image: "/images/fh5.jpg",
     size: "110 GB",
     discount: 20,
   },
@@ -149,7 +149,7 @@ export const games = [
     year: 2023,
     description:
       "Odświeżona wersja kultowego survival horroru, w którym Leon S. Kennedy próbuje uratować córkę prezydenta.",
-    image: "\images\re4remake.jpg",
+    image: "/images/re4remake.jpg",
     size: "65 GB",
     discount: 0,
   },
