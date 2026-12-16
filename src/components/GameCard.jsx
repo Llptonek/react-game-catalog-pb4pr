@@ -4,6 +4,7 @@ function GameCard({ game }) {
   // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
   const[dihText,setDihText] = useState("")
   const[dihCena,setDihCena] = useState(0)
+  const[pokazSzczegoly, setPokazSzczegoly] = useState(false);
 
 useEffect(() => {
     if (game.discount > 0) {
@@ -26,7 +27,23 @@ useEffect(() => {
         <p className="card-description game-card-description">Opis: {game.description}</p>
         <p className="card-dihText game-card-dihText">{dihText}</p>
         <p>Ocena :{game.rating}</p>
-        <button className="btn btn-primary">Szczegóły</button>
+        <button className="btn btn-primary" onClick={() => setPokazSzczegoly(!pokazSzczegoly)}>
+          {pokazSzczegoly ? "Ukryj szczegóły" : "Szczegóły"}
+        </button>
+
+        {pokazSzczegoly && (
+          <div className="game-details">
+            <hr />
+
+            <h5>Dodatkowe informacje:</h5>
+
+            <p>Wydawca: {game.wydawca}</p>
+
+            <p>Rozmiar gry: {game.size}</p>
+
+            <p>Przecena: {game.discount}%</p>
+          </div>
+        )}
       </div>
     </div>
   );
